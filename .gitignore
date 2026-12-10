@@ -1,0 +1,22 @@
+# Environment & secrets
+.env
+.env.*
+
+# Raw university PDF handouts (allow project presentation in docs/)
+*.pdf
+!docs/*.pdf
+
+# Large datasets & trained binary models (> 5 MB / external data)
+*.csv
+*.parquet
+*.zip
+*.model
+
+# Temporary / KNIME workspace artifacts
+.metadata/
+*.tmp
+*.bak
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
